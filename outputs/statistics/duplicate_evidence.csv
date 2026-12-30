@@ -1,0 +1,47 @@
+first,second,method,confirmed
+data/raw/ism/InfraredSolarModules/images/556.jpg,data/raw/ism/InfraredSolarModules/images/188.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/543.jpg,data/raw/ism/InfraredSolarModules/images/5171.jpg,identical decoded RGB,True
+data/raw/pvf/PVF-10/PVF_10_Ori/train/10healthy panel/DJI_20230228123317_0638_T_000003.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/10healthy panel/DJI_20230228123317_0638_T_000006.tif,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/2584.jpg,data/raw/ism/InfraredSolarModules/images/3087.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/2858.jpg,data/raw/ism/InfraredSolarModules/images/2973.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/3063.jpg,data/raw/ism/InfraredSolarModules/images/2790.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/2448.jpg,data/raw/ism/InfraredSolarModules/images/1566.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/4518.jpg,data/raw/ism/InfraredSolarModules/images/161.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/3449.jpg,data/raw/ism/InfraredSolarModules/images/3330.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/2746.jpg,data/raw/ism/InfraredSolarModules/images/2825.jpg,identical decoded RGB,True
+data/raw/pvf/PVF-10/PVF_10_Ori/train/10healthy panel/DJI_20230227163409_0290_T_000003.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/10healthy panel/DJI_20230227163409_0290_T_000007.tif,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/7387.jpg,data/raw/ism/InfraredSolarModules/images/1124.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/2889.jpg,data/raw/ism/InfraredSolarModules/images/2700.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/6888.jpg,data/raw/ism/InfraredSolarModules/images/483.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/640.jpg,data/raw/ism/InfraredSolarModules/images/505.jpg,identical decoded RGB,True
+data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230227163409_0290_T_000002.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230227163409_0290_T_000006.tif,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/450.jpg,data/raw/ism/InfraredSolarModules/images/7484.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/3376.jpg,data/raw/ism/InfraredSolarModules/images/3179.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/3915.jpg,data/raw/ism/InfraredSolarModules/images/7027.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/3431.jpg,data/raw/ism/InfraredSolarModules/images/3071.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/2755.jpg,data/raw/ism/InfraredSolarModules/images/3146.jpg,identical decoded RGB,True
+data/raw/pvf/PVF-10/PVF_10_Ori/train/10healthy panel/DJI_20230228123317_0638_T_000002.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/10healthy panel/DJI_20230228123317_0638_T_000005.tif,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/3539.jpg,data/raw/ism/InfraredSolarModules/images/2908.jpg,identical decoded RGB,True
+data/raw/pvf/PVF-10/PVF_10_Ori/train/09substring open circuit/DJI_20230228123317_0638_T_000001.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/09substring open circuit/DJI_20230228123317_0638_T_000004.tif,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/1585.jpg,data/raw/ism/InfraredSolarModules/images/1144.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/3479.jpg,data/raw/ism/InfraredSolarModules/images/2860.jpg,identical decoded RGB,True
+data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230227163409_0290_T_000001.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230227163409_0290_T_000005.tif,identical decoded RGB,True
+data/raw/pvf/PVF-10/PVF_10_Ori/test/10healthy panel/DJI_20230227163409_0290_T_000008.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/10healthy panel/DJI_20230227163409_0290_T_000004.tif,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/9227.jpg,data/raw/ism/InfraredSolarModules/images/9571.jpg,identical decoded RGB,True
+data/raw/ism/InfraredSolarModules/images/1448.jpg,data/raw/ism/InfraredSolarModules/images/16999.jpg,pHash <= 1; native pixel validation,True
+data/raw/ism/InfraredSolarModules/images/10147.jpg,data/raw/ism/InfraredSolarModules/images/4616.jpg,pHash <= 1; native pixel validation,False
+data/raw/ism/InfraredSolarModules/images/6321.jpg,data/raw/ism/InfraredSolarModules/images/9783.jpg,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/train/01bottom dirt/DJI_20230222140328_0731_T_000007.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/01bottom dirt/DJI_20230222143448_0579_T_000011.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/train/02break/DJI_20230223125005_0656_T_000001.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/02break/DJI_20230223125458_0782_T_000001.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/train/04junction box heat/DJI_20230227124217_0477_T_000012.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/04junction box heat/DJI_20230227124231_0483_T_000010.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/train/04junction box heat/DJI_20230227123225_0142_T_000007.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/04junction box heat/DJI_20230227124438_0544_T_000019.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/test/08junction box heat/DJI_20230227131034_0389_T_000011.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/04junction box heat/DJI_20230227130008_0027_T_000005.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230223112024_0344_T_000002.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230223123729_0451_T_000001.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230223115243_0187_T_000004.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230223135908_0042_T_000006.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230228134016_0737_T_000001.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230228134016_0737_T_000008.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230228134758_0882_T_000002.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/05hot cell/DJI_20230228134830_0895_T_000002.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/train/06shadow/DJI_20231121161602_0361_T_000011.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/06shadow/DJI_20231121161602_0361_T_000012.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/train/07short circuit panel/DJI_20230223133731_0167_T_000001.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/07short circuit panel/DJI_20230223140105_0063_T_000001.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/train/09substring open circuit/DJI_20230228134447_0802_T_000002.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/09substring open circuit/DJI_20230228155237_0339_T_000001.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/test/10healthy panel/DJI_20230222130104_0215_T_000001.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/10healthy panel/DJI_20230222131111_0522_T_000010.tif,pHash <= 1; native pixel validation,False
+data/raw/pvf/PVF-10/PVF_10_Ori/test/10healthy panel/DJI_20230223130315_0990_T_000003.tif,data/raw/pvf/PVF-10/PVF_10_Ori/train/10healthy panel/DJI_20230223120458_0467_T_000010.tif,pHash <= 1; native pixel validation,False

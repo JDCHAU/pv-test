@@ -1,0 +1,9 @@
+dataset,split,healthy,anomaly
+ism,excluded,1,1
+ism,test,1001,1001
+ism,train,7995,8002
+ism,val,1003,996
+pvf,excluded,485,1693
+pvf,test,151,403
+pvf,train,783,1758
+pvf,val,100,206

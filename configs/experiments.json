@@ -1,0 +1,69 @@
+{
+  "seed": 42,
+  "size": 128,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "epochs": 3,
+  "batch": 32,
+  "workers": 0,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "weights": "IMAGENET1K_V1",
+  "seeded_horizontal_flip": 0.5,
+  "mode": "fp32",
+  "selection": "earliest maximum source validation macro-F1",
+  "decision": "argmax logits; class 0 on exact tie",
+  "majority_tie": 0,
+  "optimizer": "AdamW",
+  "loss": "CrossEntropyLoss",
+  "fine_tune": {
+    "epochs": 3,
+    "backbone_lr": 1e-05,
+    "head_lr": 0.0001,
+    "start": "best ISM frozen checkpoint",
+    "stage": "layer4"
+  },
+  "experiments": {
+    "A": [
+      "ism",
+      "ism"
+    ],
+    "B": [
+      "ism",
+      "pvf"
+    ],
+    "C": [
+      "pvf",
+      "pvf"
+    ],
+    "D": [
+      "pvf",
+      "ism"
+    ],
+    "FT_A": [
+      "ism_ft",
+      "ism"
+    ],
+    "FT_B": [
+      "ism_ft",
+      "pvf"
+    ]
+  },
+  "feature_cache": "original and horizontally flipped source training views; validation original only; CPU RAM float32",
+  "backbone_batchnorm": "evaluation mode for all stages",
+  "split_seed": 42,
+  "augmentation": "horizontal flip after padding",
+  "pad": "zero after ImageNet normalization",
+  "resize": "bilinear, longest side 128",
+  "majority": "most frequent source training label after exclusions",
+  "weights_sha256": "b627a593bcbe140c234610266fe4f8ae95ea42fc881d091c9b6052e6b1d0590f",
+  "test_policy": "one locked test manifest per target; both directions predeclared"
+}

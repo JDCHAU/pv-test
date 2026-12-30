@@ -1,0 +1,23 @@
+dataset,cls,label,category,records
+ism,Cell,1,thermal symptom,1877
+ism,Cell-Multi,1,thermal symptom,1288
+ism,Cracking,1,physical damage,940
+ism,Diode,1,electrical finding,1499
+ism,Diode-Multi,1,electrical finding,175
+ism,Hot-Spot,1,thermal symptom,249
+ism,Hot-Spot-Multi,1,thermal symptom,246
+ism,No-Anomaly,0,healthy,10000
+ism,Offline-Module,1,electrical or thermal finding,827
+ism,Shadowing,1,external condition,1056
+ism,Soiling,1,external condition,204
+ism,Vegetation,1,external condition,1639
+pvf,Debris cover,1,external condition,410
+pvf,bottom dirt,1,external condition,377
+pvf,break,1,physical damage,131
+pvf,healthy panel,0,healthy,1519
+pvf,hot cell,1,thermal symptom,946
+pvf,junction box heat,1,thermal symptom,800
+pvf,shadow,1,external condition,303
+pvf,short circuit panel,1,electrical fault,427
+pvf,string short circuit,1,electrical fault,71
+pvf,substring open circuit,1,electrical fault,595

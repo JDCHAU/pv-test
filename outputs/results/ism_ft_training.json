@@ -1,0 +1,14 @@
+{
+  "source": "ism_ft",
+  "checkpoint": "31ce60907e8c663701f90cda5e5ae72d5528e6c4bae0efe9cb579e0aa7b8130a",
+  "seconds": 94.6315395000056,
+  "best_epoch": 3,
+  "best_macro_f1": 0.8893240756630412,
+  "input_manifests": [
+    "ism_train.csv",
+    "ism_val.csv"
+  ],
+  "majority": 1,
+  "implementation": "layer4 with fixed BatchNorm",
+  "lock": "79847056ef12df17c59597282071cc858a085e5189ffb4896a0f905713c173c3"
+}

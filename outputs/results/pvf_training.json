@@ -1,0 +1,14 @@
+{
+  "source": "pvf",
+  "checkpoint": "cf8aa0d2619e6f95005f7ce3c136084a60782fd2abadb9dd7992901eb788cc49",
+  "seconds": 7.88050210000074,
+  "best_epoch": 2,
+  "best_macro_f1": 0.722962962962963,
+  "input_manifests": [
+    "pvf_train.csv",
+    "pvf_val.csv"
+  ],
+  "majority": 1,
+  "implementation": "cached original and flipped fp32 embeddings",
+  "lock": "79847056ef12df17c59597282071cc858a085e5189ffb4896a0f905713c173c3"
+}

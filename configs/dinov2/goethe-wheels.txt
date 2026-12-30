@@ -1,0 +1,3 @@
+# Python 3.12 on x86-64 Linux. Override the two framework pins for ROCm 7.2.
+torch @ https://download-r2.pytorch.org/whl/rocm7.2/torch-2.11.0%2Brocm7.2-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=8f02a36213288ab5921e277e13f5954cc62afe7cfa899b79d739d4ef2be6510b
+torchvision @ https://download-r2.pytorch.org/whl/rocm7.2/torchvision-0.26.0%2Brocm7.2-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=2d766e7b69bfaf2fc29471ed95727fd19fa7aa88124fcf1f1808fd03bf86f226

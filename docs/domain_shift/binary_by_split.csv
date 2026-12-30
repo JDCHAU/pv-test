@@ -1,0 +1,7 @@
+dataset,split,healthy,anomaly,anomaly_share
+ism,train,7995,8002,0.5
+ism,val,1003,996,0.498
+ism,test,1001,1001,0.5
+pvf,train,783,1758,0.692
+pvf,val,100,206,0.673
+pvf,test,151,403,0.727

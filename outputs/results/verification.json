@@ -1,0 +1,67 @@
+{
+  "protocol_sha256": "79847056ef12df17c59597282071cc858a085e5189ffb4896a0f905713c173c3",
+  "splits_disjoint": true,
+  "pvf_official_test_preserved": true,
+  "runs": {
+    "A": {
+      "checkpoint": "2e79d7339491156051c5b0dc225fc16bece155d4eb425dd7bfe7589d9d448f53",
+      "reload_predictions": 32,
+      "source_selection_verified": true,
+      "frozen_parameters_verified": true,
+      "metrics_recomputed": {
+        "model": true,
+        "majority": true
+      }
+    },
+    "B": {
+      "checkpoint": "2e79d7339491156051c5b0dc225fc16bece155d4eb425dd7bfe7589d9d448f53",
+      "reload_predictions": 32,
+      "source_selection_verified": true,
+      "frozen_parameters_verified": true,
+      "metrics_recomputed": {
+        "model": true,
+        "majority": true
+      }
+    },
+    "C": {
+      "checkpoint": "cf8aa0d2619e6f95005f7ce3c136084a60782fd2abadb9dd7992901eb788cc49",
+      "reload_predictions": 32,
+      "source_selection_verified": true,
+      "frozen_parameters_verified": true,
+      "metrics_recomputed": {
+        "model": true,
+        "majority": true
+      }
+    },
+    "D": {
+      "checkpoint": "cf8aa0d2619e6f95005f7ce3c136084a60782fd2abadb9dd7992901eb788cc49",
+      "reload_predictions": 32,
+      "source_selection_verified": true,
+      "frozen_parameters_verified": true,
+      "metrics_recomputed": {
+        "model": true,
+        "majority": true
+      }
+    },
+    "FT_A": {
+      "checkpoint": "31ce60907e8c663701f90cda5e5ae72d5528e6c4bae0efe9cb579e0aa7b8130a",
+      "reload_predictions": 32,
+      "source_selection_verified": true,
+      "frozen_parameters_verified": true,
+      "metrics_recomputed": {
+        "model": true,
+        "majority": true
+      }
+    },
+    "FT_B": {
+      "checkpoint": "31ce60907e8c663701f90cda5e5ae72d5528e6c4bae0efe9cb579e0aa7b8130a",
+      "reload_predictions": 32,
+      "source_selection_verified": true,
+      "frozen_parameters_verified": true,
+      "metrics_recomputed": {
+        "model": true,
+        "majority": true
+      }
+    }
+  }
+}

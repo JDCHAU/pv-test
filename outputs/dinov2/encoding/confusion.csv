@@ -1,0 +1,13 @@
+source,method,colour,sampling,seed,cell,true_class,pred_healthy,pred_anomaly
+pvf,finetune,rgb,proportional,42,C,healthy,147,4
+pvf,finetune,rgb,proportional,42,C,anomaly,16,387
+pvf,finetune,rgb,proportional,42,D,healthy,916,85
+pvf,finetune,rgb,proportional,42,D,anomaly,399,602
+pvf,finetune,rgb,proportional,43,C,healthy,145,6
+pvf,finetune,rgb,proportional,43,C,anomaly,14,389
+pvf,finetune,rgb,proportional,43,D,healthy,813,188
+pvf,finetune,rgb,proportional,43,D,anomaly,277,724
+pvf,finetune,rgb,proportional,44,C,healthy,138,13
+pvf,finetune,rgb,proportional,44,C,anomaly,17,386
+pvf,finetune,rgb,proportional,44,D,healthy,376,625
+pvf,finetune,rgb,proportional,44,D,anomaly,71,930

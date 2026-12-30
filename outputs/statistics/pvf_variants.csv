@@ -1,0 +1,4 @@
+variant,crops,missing_crop_ids,extra_crop_ids,different_partition,different_semantic_class
+PVF_10_110x60,5579,0,0,0,0
+PVF_10_112x112,5579,0,0,994,0
+PVF_10_Ori,5579,0,0,0,0

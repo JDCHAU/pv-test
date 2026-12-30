@@ -1,0 +1,10 @@
+# Preserve byte fingerprints in the historical pre-test lock on every Git checkout.
+configs/*.json -text
+data/processed/*.csv text eol=crlf
+outputs/protocol.lock.json -text
+src/**/*.py -text
+
+# These files are fingerprinted for DINO run dispatch and source provenance.
+configs/dinov2/*.json text eol=lf
+configs/dinov2/*.csv text eol=lf
+scripts/dinov2.py text eol=lf

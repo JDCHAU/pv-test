@@ -1,0 +1,7 @@
+coarse,ism_classes,ism_crops,ism_share,pvf_classes,pvf_crops,pvf_share
+healthy,No-Anomaly,9999,0.5,healthy panel,1034,0.304
+cell,"Cell, Cell-Multi, Hot-Spot, Hot-Spot-Multi",3656,0.183,hot cell,558,0.164
+electrical,"Diode, Diode-Multi, Offline-Module",2495,0.125,"short circuit panel, string short circuit, substring open circuit",679,0.2
+external,"Shadowing, Soiling, Vegetation",2899,0.145,"Debris cover, bottom dirt, shadow",634,0.186
+damage,Cracking,937,0.047,break,98,0.029
+masked,"Cell, Cell-Multi, Cracking, Diode, Hot-Spot, Offline-Module",12,0.001,junction box heat,398,0.117

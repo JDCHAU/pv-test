@@ -1,0 +1,23 @@
+dataset,native,train,val,test,total,binary,coarse
+ism,No-Anomaly,7995,1003,1001,9999,0,healthy
+ism,Cell,1496,192,189,1877,1,cell
+ism,Cell-Multi,1047,121,120,1288,1,cell
+ism,Hot-Spot,196,26,27,249,1,cell
+ism,Hot-Spot-Multi,193,26,27,246,1,cell
+ism,Cracking,742,94,104,940,1,damage
+ism,Diode,1196,156,146,1498,1,electrical
+ism,Diode-Multi,143,16,16,175,1,electrical
+ism,Offline-Module,661,81,85,827,1,electrical
+ism,Shadowing,836,110,110,1056,1,external
+ism,Soiling,166,17,21,204,1,external
+ism,Vegetation,1326,157,156,1639,1,external
+pvf,healthy panel,783,100,151,1034,0,healthy
+pvf,hot cell,423,41,94,558,1,cell
+pvf,break,76,9,13,98,1,damage
+pvf,short circuit panel,74,25,42,141,1,electrical
+pvf,string short circuit,43,3,7,53,1,electrical
+pvf,substring open circuit,387,39,59,485,1,electrical
+pvf,Debris cover,177,28,41,246,1,external
+pvf,bottom dirt,138,10,37,185,1,external
+pvf,shadow,161,12,30,203,1,external
+pvf,junction box heat,279,39,80,398,1,masked

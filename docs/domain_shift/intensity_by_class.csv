@@ -1,0 +1,5 @@
+dataset,binary,crops,gray_mean_fg,gray_std_fg,black_fill
+ism,0,9999,0.592,0.064,0.0
+ism,1,9999,0.647,0.084,0.0
+pvf,0,1034,0.499,0.053,0.201
+pvf,1,2367,0.532,0.084,0.195

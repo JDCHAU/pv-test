@@ -1,0 +1,94 @@
+{
+  "ism": {
+    "No-Anomaly": [
+      0,
+      "healthy"
+    ],
+    "Cell": [
+      1,
+      "thermal symptom"
+    ],
+    "Cell-Multi": [
+      1,
+      "thermal symptom"
+    ],
+    "Cracking": [
+      1,
+      "physical damage"
+    ],
+    "Hot-Spot": [
+      1,
+      "thermal symptom"
+    ],
+    "Hot-Spot-Multi": [
+      1,
+      "thermal symptom"
+    ],
+    "Shadowing": [
+      1,
+      "external condition"
+    ],
+    "Diode": [
+      1,
+      "electrical finding"
+    ],
+    "Diode-Multi": [
+      1,
+      "electrical finding"
+    ],
+    "Vegetation": [
+      1,
+      "external condition"
+    ],
+    "Soiling": [
+      1,
+      "external condition"
+    ],
+    "Offline-Module": [
+      1,
+      "electrical or thermal finding"
+    ]
+  },
+  "pvf": {
+    "healthy panel": [
+      0,
+      "healthy"
+    ],
+    "bottom dirt": [
+      1,
+      "external condition"
+    ],
+    "break": [
+      1,
+      "physical damage"
+    ],
+    "Debris cover": [
+      1,
+      "external condition"
+    ],
+    "junction box heat": [
+      1,
+      "thermal symptom"
+    ],
+    "hot cell": [
+      1,
+      "thermal symptom"
+    ],
+    "shadow": [
+      1,
+      "external condition"
+    ],
+    "short circuit panel": [
+      1,
+      "electrical fault"
+    ],
+    "string short circuit": [
+      1,
+      "electrical fault"
+    ],
+    "substring open circuit": [
+      1,
+      "electrical fault"
+    ]
+  }
+}

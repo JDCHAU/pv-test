@@ -1,0 +1,15 @@
+{
+  "label": "binary",
+  "preprocess": {
+    "size": 224, "colour": "gray3", "resize": "fit_longest", "portrait": false,
+    "interpolation": "bicubic", "normalize": true
+  },
+  "augment": {
+    "hflip": 0.5, "vflip": 0.0, "rot180": 0.0, "translate": 0.0,
+    "scale": [1.0, 1.0], "brightness": [1.0, 1.0], "contrast": [1.0, 1.0]
+  },
+  "batch_size": 32, "workers": 0, "epochs": 10, "head_epochs": 10,
+  "optimizer": "adamw", "scheduler": "constant",
+  "backbone_lr": 0.00001, "head_lr": 0.001, "projection_lr": 0.001,
+  "weight_decay": 0.01, "temperature": 0.1, "projection_dim": 128
+}

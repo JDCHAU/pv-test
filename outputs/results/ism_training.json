@@ -1,0 +1,14 @@
+{
+  "source": "ism",
+  "checkpoint": "2e79d7339491156051c5b0dc225fc16bece155d4eb425dd7bfe7589d9d448f53",
+  "seconds": 37.84871900000144,
+  "best_epoch": 3,
+  "best_macro_f1": 0.8393553877039386,
+  "input_manifests": [
+    "ism_train.csv",
+    "ism_val.csv"
+  ],
+  "majority": 1,
+  "implementation": "cached original and flipped fp32 embeddings",
+  "lock": "79847056ef12df17c59597282071cc858a085e5189ffb4896a0f905713c173c3"
+}

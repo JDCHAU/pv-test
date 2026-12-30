@@ -1,0 +1,14 @@
+source,method,colour,sampling,metric,n,mean,sd
+pvf,finetune,rgb,proportional,C/accuracy,3,0.9578820697954272,0.010421485003422867
+pvf,finetune,rgb,proportional,C/macro_f1,3,0.9476820550761403,0.01334217225867582
+pvf,finetune,rgb,proportional,C/balanced_accuracy,3,0.9551761348386002,0.016854346134365393
+pvf,finetune,rgb,proportional,C/auroc,3,0.989565017336861,0.0036491348410820044
+pvf,finetune,rgb,proportional,C/healthy_recall,3,0.9492273730684326,0.03129679222683846
+pvf,finetune,rgb,proportional,C/anomaly_recall,3,0.9611248966087675,0.003790385190203329
+pvf,finetune,rgb,proportional,D/accuracy,3,0.7261072261072261,0.06405367658060593
+pvf,finetune,rgb,proportional,D/macro_f1,3,0.7143117242903898,0.07899240657018788
+pvf,finetune,rgb,proportional,D/balanced_accuracy,3,0.7261072261072261,0.06405367658060593
+pvf,finetune,rgb,proportional,D/auroc,3,0.8546149155539764,0.0035628901245947976
+pvf,finetune,rgb,proportional,D/healthy_recall,3,0.700965700965701,0.28641261656444506
+pvf,finetune,rgb,proportional,D/anomaly_recall,3,0.7512487512487512,0.1656173733102939
+pvf,finetune,rgb,proportional,within_minus_cross_macro_f1,3,0.23337033078575053,0.06574532590748447

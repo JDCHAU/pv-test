@@ -1,0 +1,48 @@
+{
+  "description": "SHA-256 and binary class counts of the frozen split files.",
+  "line_endings": "CRLF (enforced by .gitattributes)",
+  "files": {
+    "manifest.csv": {
+      "sha256": "dd02db70f210ce422026f3735dce13eef5e62231fe51b5e23e4d88ab460088ad",
+      "rows": 25579,
+      "healthy": 11519,
+      "anomaly": 14060
+    },
+    "ism_train.csv": {
+      "sha256": "fba45d7245438db724f32741ce7c92b2b685cd1b6394556ac4acbf49b5af3791",
+      "rows": 15997,
+      "healthy": 7995,
+      "anomaly": 8002
+    },
+    "ism_val.csv": {
+      "sha256": "2c4d5451afde041deae3e0aa37c7741aa401cb43b9765fe594525223508fe2c7",
+      "rows": 1999,
+      "healthy": 1003,
+      "anomaly": 996
+    },
+    "ism_test.csv": {
+      "sha256": "38016c3eaca57109dbce5d13abb9928837e2da4bcc64556ad531bd929324627a",
+      "rows": 2002,
+      "healthy": 1001,
+      "anomaly": 1001
+    },
+    "pvf_train.csv": {
+      "sha256": "1627da71eb6b4451d4c73753f3b5ad1badb4b8bf29a8edba35204568926e280e",
+      "rows": 2541,
+      "healthy": 783,
+      "anomaly": 1758
+    },
+    "pvf_val.csv": {
+      "sha256": "455d92d27a422802d56e27f091d1f0590bba9fae8dee9e5ad05c33224aed34a5",
+      "rows": 306,
+      "healthy": 100,
+      "anomaly": 206
+    },
+    "pvf_test.csv": {
+      "sha256": "dc261fe08217c1eda40e81646cb43c72130847117999bc39f0fc082bbda244ea",
+      "rows": 554,
+      "healthy": 151,
+      "anomaly": 403
+    }
+  }
+}

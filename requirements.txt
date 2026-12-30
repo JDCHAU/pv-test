@@ -1,0 +1,11 @@
+# Install the backend-specific torch and torchvision wheels first (see README).
+torch==2.7.1
+torchvision==0.22.1
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+matplotlib==3.10.3
+Pillow==11.3.0
+tabulate==0.9.0
+pytest==8.4.1

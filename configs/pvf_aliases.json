@@ -1,0 +1,26 @@
+{
+  "train": {
+    "01bottom dirt": "bottom dirt",
+    "02break": "break",
+    "03Debris cover": "Debris cover",
+    "04junction box heat": "junction box heat",
+    "05hot cell": "hot cell",
+    "06shadow": "shadow",
+    "07short circuit panel": "short circuit panel",
+    "08string short circuit": "string short circuit",
+    "09substring open circuit": "substring open circuit",
+    "10healthy panel": "healthy panel"
+  },
+  "test": {
+    "01substring open circuit": "substring open circuit",
+    "02short circuit panel": "short circuit panel",
+    "03string short circuit": "string short circuit",
+    "04Debris cover": "Debris cover",
+    "05shadow": "shadow",
+    "06bottom dirt": "bottom dirt",
+    "07break": "break",
+    "08junction box heat": "junction box heat",
+    "09hot cell": "hot cell",
+    "10healthy panel": "healthy panel"
+  }
+}

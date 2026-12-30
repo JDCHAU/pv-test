@@ -1,0 +1,3 @@
+dataset,file_mode,colored_share,unique_colours_median,saturation_mean,black_fill_mean,gray_mean_fg,gray_std_fg_within_crop,gray_mean_fg_sd_across_crops
+ism,L,0.0,86,0.0,0.0,0.619,0.074,0.132
+pvf,RGB,1.0,2363,0.769,0.197,0.522,0.074,0.163

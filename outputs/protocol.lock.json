@@ -1,0 +1,134 @@
+{
+  "created": "2026-11-24T17:15:53.159434+00:00",
+  "hashes": {
+    "configs/experiments.json": "781e1cb13df07cd7f7e0760a9de125c87f8a90af5c4e0e098415f117825c8b7d",
+    "configs/labels.json": "23ed73ff42d78626f439a5763d4b5ec5060dc6fe7290679b145d12e3e03f25d4",
+    "configs/pvf_aliases.json": "ab8ea25cf4172a1813a4281352128a72c2c98d812db5560e5c707b9acc7b07b0",
+    "data/processed/ism_test.csv": "38016c3eaca57109dbce5d13abb9928837e2da4bcc64556ad531bd929324627a",
+    "data/processed/ism_train.csv": "fba45d7245438db724f32741ce7c92b2b685cd1b6394556ac4acbf49b5af3791",
+    "data/processed/ism_val.csv": "2c4d5451afde041deae3e0aa37c7741aa401cb43b9765fe594525223508fe2c7",
+    "data/processed/manifest.csv": "dd02db70f210ce422026f3735dce13eef5e62231fe51b5e23e4d88ab460088ad",
+    "data/processed/pvf_test.csv": "dc261fe08217c1eda40e81646cb43c72130847117999bc39f0fc082bbda244ea",
+    "data/processed/pvf_train.csv": "1627da71eb6b4451d4c73753f3b5ad1badb4b8bf29a8edba35204568926e280e",
+    "data/processed/pvf_val.csv": "455d92d27a422802d56e27f091d1f0590bba9fae8dee9e5ad05c33224aed34a5",
+    "src/models/resnet.py": "baadd0d2661a475fcdd248ec8b064b7481395a876133ab8e2febf6e8888a6b2b",
+    "src/datasets/loader.py": "19ec4944a9d3849d0e7ec16361b08372cecf585ce6560910328cc297e14a07ac",
+    "src/evaluation/metrics.py": "e5645199b1d36c9b24cf42f9df637a316e6671342a57178475148d8dfa35f30e",
+    "src/training/run.py": "b99abaa11d7416a949fcf5055250d959caee52cabe6e9e446d73e1a0824df64f",
+    "src/evaluation/run.py": "0c4c195d6af308775ad0f5dfd47a3991c98ab06e6a8f5ca96ede93e26f54ec36",
+    "src/training/protocol.py": "95fd13675f1e99e2068ae0b91aca7f88d780d4617b29d2f58951ed2dd9c81f3f"
+  },
+  "device": "cuda",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "os": "Windows-11-10.0.26200-SP0",
+  "gpu": "NVIDIA GeForce RTX 2060",
+  "cuda": "12.6",
+  "cudnn": 90701,
+  "software": [
+    "cloudpickle==3.1.3",
+    "colorama==0.4.6",
+    "contourpy==1.4.0",
+    "cycler==0.12.1",
+    "filelock==4.2.4",
+    "fonttools==4.68.0",
+    "fsspec==2026.9.0",
+    "iniconfig==2.3.1",
+    "Jinja2==3.1.6",
+    "joblib==1.6.0",
+    "kiwisolver==1.5.1",
+    "MarkupSafe==3.0.3",
+    "matplotlib==3.10.3",
+    "mpmath==1.3.0",
+    "networkx==3.7",
+    "numpy==2.2.6",
+    "packaging==26.4",
+    "pandas==2.2.3",
+    "pillow==11.3.0",
+    "pluggy==1.7.0",
+    "Pygments==2.21.0",
+    "pyparsing==3.3.3",
+    "pytest==8.4.1",
+    "python-dateutil==4.0.0",
+    "pytz==2026.6",
+    "ruff==0.11.13",
+    "scikit-learn==1.6.1",
+    "scipy==1.15.3",
+    "setuptools==78.1.0",
+    "sympy==1.14.0",
+    "tabulate==0.9.0",
+    "threadpoolctl==3.8.0",
+    "torch==2.7.1+cu126",
+    "torchvision==0.22.1+cu126",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.6"
+  ],
+  "configuration": {
+    "seed": 42,
+    "size": 128,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "epochs": 3,
+    "batch": 32,
+    "workers": 0,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "weights": "IMAGENET1K_V1",
+    "seeded_horizontal_flip": 0.5,
+    "mode": "fp32",
+    "selection": "earliest maximum source validation macro-F1",
+    "decision": "argmax logits; class 0 on exact tie",
+    "majority_tie": 0,
+    "optimizer": "AdamW",
+    "loss": "CrossEntropyLoss",
+    "fine_tune": {
+      "epochs": 3,
+      "backbone_lr": 1e-05,
+      "head_lr": 0.0001,
+      "start": "best ISM frozen checkpoint",
+      "stage": "layer4"
+    },
+    "experiments": {
+      "A": [
+        "ism",
+        "ism"
+      ],
+      "B": [
+        "ism",
+        "pvf"
+      ],
+      "C": [
+        "pvf",
+        "pvf"
+      ],
+      "D": [
+        "pvf",
+        "ism"
+      ],
+      "FT_A": [
+        "ism_ft",
+        "ism"
+      ],
+      "FT_B": [
+        "ism_ft",
+        "pvf"
+      ]
+    },
+    "feature_cache": "original and horizontally flipped source training views; validation original only; CPU RAM float32",
+    "backbone_batchnorm": "evaluation mode for all stages",
+    "split_seed": 42,
+    "augmentation": "horizontal flip after padding",
+    "pad": "zero after ImageNet normalization",
+    "resize": "bilinear, longest side 128",
+    "majority": "most frequent source training label after exclusions",
+    "weights_sha256": "b627a593bcbe140c234610266fe4f8ae95ea42fc881d091c9b6052e6b1d0590f",
+    "test_policy": "one locked test manifest per target; both directions predeclared"
+  }
+}
